@@ -1,0 +1,11 @@
+<svg width="260" height="100" viewBox="0 0 260 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="260" height="100" fill="#FFFFFF"/>
+  <path d="M45 8L8 55H31L20 92L61 42H38L45 8Z" fill="#FFC42E"/>
+  <path d="M75 8L38 55H61L50 92L91 42H68L75 8Z" fill="#D9D9D9"/>
+  <text x="103" y="43" fill="#575757" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">
+    TRUSTED
+  </text>
+  <text x="103" y="75" fill="#575757" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">
+    SOLUTIONS
+  </text>
+</svg>

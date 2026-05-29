@@ -1,0 +1,21 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+@keyframes partners-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 0.75rem));
+  }
+}
+
+.partners-marquee {
+  animation: partners-marquee 28s linear infinite;
+}
+
+.partners-marquee:hover {
+  animation-play-state: paused;
+}
