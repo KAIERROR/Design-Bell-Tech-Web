@@ -5,6 +5,7 @@ import ministryLogo from '../../imports/partner-ministry-education.png';
 import ntuiicLogo from '../../imports/partner-ntuiic.png';
 import mitwellLogo from '../../imports/partner-mitwell.png';
 import yihmingLogo from '../../imports/partner-yihming.png';
+import longRiverLogo from '../../imports/partner-long-river.svg';
 import trustedSolutionsLogo from '../../imports/advisor-trusted-solutions.svg';
 import type { LocalizedProps } from '../i18n';
 import { VirtualizedGrid } from './VirtualizedGrid';
@@ -22,7 +23,8 @@ export function Partners({ language }: LocalizedProps) {
         { name: 'NTU Innovation Incubation Center', logo: ntuiicLogo },
         { name: 'MiTWell / Rayli Intelligent Works Co., Ltd.', logo: mitwellLogo },
         { name: 'Yi Ming Trading', logo: yihmingLogo },
-        { name: 'Trusted Solutions Co., Ltd.', logo: trustedSolutionsLogo }
+        { name: 'Trusted Solutions Co., Ltd.', logo: trustedSolutionsLogo },
+        { name: 'Long River International Patent & Trademark Law Office', logo: longRiverLogo }
       ]
     },
     zh: {
@@ -36,7 +38,8 @@ export function Partners({ language }: LocalizedProps) {
         { name: '\u570b\u7acb\u81fa\u7063\u5927\u5b78\u5275\u65b0\u80b2\u6210\u4e2d\u5fc3', logo: ntuiicLogo },
         { name: 'MiTWell / \u745e\u5229\u667a\u5de5\u80a1\u4efd\u6709\u9650\u516c\u53f8', logo: mitwellLogo },
         { name: '\u76ca\u660e\u8cbf\u6613', logo: yihmingLogo },
-        { name: '\u5146\u5229\u8c50\u80a1\u4efd\u6709\u9650\u516c\u53f8', logo: trustedSolutionsLogo }
+        { name: '\u5146\u5229\u8c50\u80a1\u4efd\u6709\u9650\u516c\u53f8', logo: trustedSolutionsLogo },
+        { name: '\u9577\u6c5f\u570b\u969b\u5c08\u5229\u5546\u6a19\u4e8b\u52d9\u6240', logo: longRiverLogo }
       ]
     }
   }[language];

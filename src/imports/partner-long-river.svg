@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 160" role="img" aria-labelledby="title desc">
+  <title id="title">Long River International Patent and Trademark Law Office</title>
+  <desc id="desc">Logo for Long River International Patent and Trademark Law Office.</desc>
+  <rect width="560" height="160" fill="#ffffff"/>
+  <g fill="none" stroke="#d7242a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 34h98"/>
+    <path d="M26 52h88"/>
+    <path d="M26 70h72"/>
+    <path d="M26 88h92"/>
+    <path d="M26 106h76"/>
+    <path d="M26 124h98"/>
+    <path d="M42 34v90"/>
+    <path d="M62 52v54h34"/>
+    <path d="M84 70v36"/>
+    <path d="M104 88v36"/>
+    <path d="M124 34v90"/>
+  </g>
+  <g fill="#2b2b2b">
+    <text x="150" y="62" font-family="'Noto Serif TC', 'PMingLiU', serif" font-size="34" font-weight="700" letter-spacing="2">
+      長江國際專利商標事務所
+    </text>
+    <text x="151" y="98" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" letter-spacing=".8">
+      LONG RIVER INTERNATIONAL PATENT
+    </text>
+    <text x="151" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" letter-spacing=".8">
+      &amp; TRADEMARK LAW OFFICE
+    </text>
+  </g>
+</svg>
